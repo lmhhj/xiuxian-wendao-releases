@@ -1,0 +1,4 @@
+737b7498ad45419c37569658847355b8e78fc9f63f4737b4cdc41e58d705ccd1  xiuxian-wendao-1.4.8+17-android-arm64.apk
+7034e4bba07b72ab43e51dbd2f555e928f1dfe77ec387a73323618d4fc0fc65f  xiuxian-wendao-1.4.8+17-ios-unsigned.ipa
+31bb0419367aaac1d66f7e489366b9bba55d8feb8a4090a4a20c35c0e1b7d12b  xiuxian-wendao-1.4.8+17-macos-universal.dmg
+425788623b0e1382e654685742f4a6cfd1c45d343db32fa4b22bea7664dbfe73  xiuxian-wendao-1.4.8+17-windows-x64-portable.zip
