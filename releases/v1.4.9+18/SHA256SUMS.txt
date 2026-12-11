@@ -1,4 +1,4 @@
-179b22b354043b30b515fca373b990a3c8273bb9ff680b88cc4eb7cae86350a6  xiuxian-wendao-1.4.9+18-android-arm64.apk
-90533bafd5726432b3756179476e088e09c2c357ed32732b2e76a53ab3678b96  xiuxian-wendao-1.4.9+18-ios-unsigned.ipa
-f5a153a21c1e0cb7fa68eaa3ed189ec7099d0a57d7ffa17d66e00780b53d6597  xiuxian-wendao-1.4.9+18-macos-universal.dmg
-82c9b98b1e1fb4d6cb00d5ffe763d0871834ebeb4385b7aa6487680bde370d8d  xiuxian-wendao-1.4.9+18-windows-x64-portable.zip
+f8888ea24b1ff2e19f9ea9d4e34b521e0071e185a09c74a1fa1b56fb97d3ed8a  xiuxian-wendao-1.4.9+18-android-arm64.apk
+62819e8e04f506b6d505c21170c4fcd691c109c1b865b4a82c1bbad829852170  xiuxian-wendao-1.4.9+18-ios-unsigned.ipa
+83dbdc59c0cd70cc81ec8b3ae40cc2302ecb1f333703dd07ce98094a72ae3481  xiuxian-wendao-1.4.9+18-macos-universal.dmg
+4861179007afb0530c9b6fedd7710f6309d0bb1c40a701dfaea4d8b42da2aad2  xiuxian-wendao-1.4.9+18-windows-x64-portable.zip
